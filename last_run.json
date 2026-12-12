@@ -1,0 +1,92 @@
+{
+ "backfill": {
+  "command": "backfill",
+  "started_at": "2026-12-12T13:57:35+08:00",
+  "finished_at": "2026-12-12T13:57:35+08:00",
+  "problems": []
+ },
+ "run": {
+  "command": "run",
+  "started_at": "2026-12-12T13:57:35+08:00",
+  "result": {
+   "date": "2026-12-12",
+   "ok": false,
+   "message": "2026-12-12 查無外資買賣超資料（假日、或尚未公布：證交所約 15:00 後、櫃買約 15:30 後更新）"
+  },
+  "finished_at": "2026-12-12T13:57:48+08:00",
+  "problems": [
+   "WARNING app.pipeline: 2026-12-12 查無外資買賣超資料（假日、或尚未公布：證交所約 15:00 後、櫃買約 15:30 後更新）"
+  ]
+ },
+ "replay": {
+  "command": "replay",
+  "started_at": "2026-11-26T13:35:28+08:00",
+  "finished_at": "2026-11-26T13:37:44+08:00",
+  "problems": [
+   "WARNING app.pipeline: 2026-11-26 查無外資買賣超資料（假日、或尚未公布：證交所約 15:00 後、櫃買約 15:30 後更新）"
+  ]
+ },
+ "night": {
+  "command": "night",
+  "started_at": "2026-12-11T23:42:52+08:00",
+  "result": {
+   "contract": "TX",
+   "month": "202612",
+   "night_date": "2026-12-11",
+   "ref_date": "2026-12-10",
+   "close": 37695.0,
+   "ref_close": 38930.0,
+   "change": -1235.0,
+   "change_pct": -0.03172,
+   "score": -0.9965,
+   "notes": [
+    "夜盤大跌：買入名單建議等開盤後走勢穩定再分批進場，或降低部位",
+    "持股留意開低跳空跌破停損"
+   ],
+   "fetched_at": "2026-12-11T23:42"
+  },
+  "finished_at": "2026-12-11T23:42:54+08:00",
+  "problems": []
+ },
+ "notify": {
+  "command": "notify",
+  "started_at": "2026-12-11T23:43:50+08:00",
+  "result": {
+   "date": "2026-12-09",
+   "sent": [],
+   "skipped": [],
+   "failed": []
+  },
+  "finished_at": "2026-12-11T23:43:53+08:00",
+  "problems": [
+   "WARNING app.notify: 沒有設定任何推播管道（LINE / Telegram / ntfy），略過"
+  ]
+ },
+ "news": {
+  "command": "news",
+  "started_at": "2026-12-11T23:42:54+08:00",
+  "result": {
+   "ok": true,
+   "since": "2026-12-09T13:00",
+   "news": 170,
+   "analyzed": 27,
+   "analyzers": {
+    "lexicon": 27
+   }
+  },
+  "finished_at": "2026-12-11T23:43:08+08:00",
+  "problems": []
+ },
+ "compact": {
+  "command": "compact",
+  "started_at": "2026-12-12T13:58:28+08:00",
+  "result": {
+   "權證等股價": 0,
+   "過舊股價": 0,
+   "過舊外資": 0,
+   "過舊新聞": 0
+  },
+  "finished_at": "2026-12-12T13:58:28+08:00",
+  "problems": []
+ }
+}
